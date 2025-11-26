@@ -15,3 +15,6 @@ C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI
 C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.DataAccess\obj\Debug\net8.0\SecureTaskAPI.DataAccess.pdb
 C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.DataAccess\obj\Debug\net8.0\SecureTaskAPI.DataAccess.genruntimeconfig.cache
 C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.DataAccess\obj\Debug\net8.0\ref\SecureTaskAPI.DataAccess.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.DataAccess\bin\Debug\net8.0\SecureTaskAPI.Models.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.DataAccess\bin\Debug\net8.0\SecureTaskAPI.Models.pdb
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.DataAccess\obj\Debug\net8.0\SecureTaskAPI.DataAccess.sourcelink.json

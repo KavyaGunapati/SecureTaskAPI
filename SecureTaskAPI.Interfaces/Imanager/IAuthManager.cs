@@ -1,6 +1,5 @@
 ﻿
 using SecureTaskAPI.Models.DTOs;
-using SecureTaskAPI.Models.DTOs.SecureTaskAPI.Models.DTOs;
 
 namespace SecureTaskAPI.Interfaces.IManager
 {
@@ -14,5 +13,6 @@ namespace SecureTaskAPI.Interfaces.IManager
         Task<Result<List<UserResponse>>> GetUsersByRoleAsync(string role);
         Task<Result<UserResponse>> UpdateUserAsync(string userId, UpdateUser dto);
         Task<Result> DeleteUserAsync(string userId);
+        Task<Result> SignOut(string userId);
     }
 }

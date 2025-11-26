@@ -12,3 +12,4 @@ C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI
 C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Models\obj\Debug\net8.0\SecureTaskAPI.Models.pdb
 C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Models\obj\Debug\net8.0\SecureTaskAPI.Models.genruntimeconfig.cache
 C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Models\obj\Debug\net8.0\ref\SecureTaskAPI.Models.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Models\obj\Debug\net8.0\SecureTaskAPI.Models.sourcelink.json

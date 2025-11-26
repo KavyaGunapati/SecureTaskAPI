@@ -12,3 +12,11 @@ C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI
 C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Managers\obj\Debug\net8.0\SecureTaskAPI.Managers.pdb
 C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Managers\obj\Debug\net8.0\SecureTaskAPI.Managers.genruntimeconfig.cache
 C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Managers\obj\Debug\net8.0\ref\SecureTaskAPI.Managers.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Managers\bin\Debug\net8.0\SecureTaskAPI.DataAccess.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Managers\bin\Debug\net8.0\SecureTaskAPI.Interfaces.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Managers\bin\Debug\net8.0\SecureTaskAPI.Models.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Managers\bin\Debug\net8.0\SecureTaskAPI.DataAccess.pdb
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Managers\bin\Debug\net8.0\SecureTaskAPI.Interfaces.pdb
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Managers\bin\Debug\net8.0\SecureTaskAPI.Models.pdb
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Managers\obj\Debug\net8.0\SecureTaskAPI.Managers.sourcelink.json
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Managers\obj\Debug\net8.0\SecureTa.9A6D8238.Up2Date

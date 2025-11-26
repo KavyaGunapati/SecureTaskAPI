@@ -9,7 +9,7 @@ namespace SecureTaskAPI.Interfaces.IRepository
         Task<List<T>> GetAllAsync();
         Task AddAsync(T entity);
         Task UpdateAsync(T entity);
-        Task FindAsync(Expression<Func<T, bool>> predicate);
-        Task DeleteAsync(int id);
+        Task<List<T>> FindAsync(Expression<Func<T, bool>> predicate);
+        Task DeleteAsync(T entity);
     }
 }

@@ -1,39 +1,50 @@
-﻿using SecureTaskAPI.Interfaces.IRepository;
+﻿using Microsoft.EntityFrameworkCore;
+using SecureTaskAPI.DataAccess.Context;
+using SecureTaskAPI.Interfaces.IRepository;
 using System.Linq.Expressions;
 
 namespace SecureTaskAPI.DataAccess.Repository
 {
     public class BaseRepository<T> : IGenericRepository<T> where T : class
     {
-        
-        public Task AddAsync(T entity)
+        private readonly AppDbContext _context;
+        public BaseRepository(AppDbContext context)
         {
-            throw new NotImplementedException();
+            _context = context;
+        }
+        public async Task AddAsync(T entity)
+        {
+            await _context.Set<T>().AddAsync(entity);
+            await _context.SaveChangesAsync();
         }
 
-        public Task DeleteAsync(int id)
+        public async Task DeleteAsync(T entity)
         {
-            throw new NotImplementedException();
+             _context.Set<T>().Remove(entity);
+            await _context.SaveChangesAsync();
         }
 
-        public Task FindAsync(Expression<Func<T, bool>> predicate)
+        public async Task<List<T>> FindAsync(Expression<Func<T, bool>> predicate)
         {
-            throw new NotImplementedException();
+           return await _context.Set<T>().Where(predicate).ToListAsync();
+            
         }
 
-        public Task<List<T>> GetAllAsync()
+        public async Task<List<T>> GetAllAsync()
         {
-            throw new NotImplementedException();
+           return await _context.Set<T>().ToListAsync();
+
         }
 
-        public Task<T> GetByIdAsync(int id)
+        public async Task<T> GetByIdAsync(int id)
         {
-            throw new NotImplementedException();
+            return await _context.Set<T>().FindAsync(id);
         }
 
-        public Task UpdateAsync(T entity)
+        public async Task UpdateAsync(T entity)
         {
-            throw new NotImplementedException();
+            _context.Set<T>().Update(entity);
+            await _context.SaveChangesAsync();
         }
     }
 }

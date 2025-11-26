@@ -7,7 +7,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="AutoMapper" Version="15.1.0" />
+    <PackageReference Include="AutoMapper" Version="12.0.0" />
+    <PackageReference Include="AutoMapper.Extensions.Microsoft.DependencyInjection" Version="12.0.0" />
     <PackageReference Include="BCrypt.Net-Next" Version="4.0.3" />
     <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.18" />
     <PackageReference Include="Microsoft.AspNetCore.Hosting.Abstractions" Version="2.3.0" />
@@ -22,12 +23,11 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Controllers\" />
-  </ItemGroup>
-
-  <ItemGroup>
     <ProjectReference Include="..\SecureTaskAPI.DataAccess\SecureTaskAPI.DataAccess.csproj" />
+    <ProjectReference Include="..\SecureTaskAPI.Interfaces\SecureTaskAPI.Interfaces.csproj" />
+    <ProjectReference Include="..\SecureTaskAPI.Managers\SecureTaskAPI.Managers.csproj" />
     <ProjectReference Include="..\SecureTaskAPI.Models\SecureTaskAPI.Models.csproj" />
+    <ProjectReference Include="..\SecureTaskAPI.Services\SecureTaskAPI.Services.csproj" />
   </ItemGroup>
 
 </Project>

@@ -1,13 +1,12 @@
 ﻿using AutoMapper;
 using SecureTaskAPI.DataAccess.Entities;
 using SecureTaskAPI.Models.DTOs;
-using SecureTaskAPI.Models.DTOs.SecureTaskAPI.Models.DTOs;
 
 namespace SecureTaskAPI.Profiles
 {
-    public class MappingProfiles:Profile
+    public class MappingProfile:Profile
     {
-        public MappingProfiles() 
+        public MappingProfile() 
         {
             CreateMap<User, UserResponse>();
             CreateMap<TaskItem,TaskResponse>();

@@ -5,7 +5,6 @@ using SecureTaskAPI.Interfaces.IManager;
 using SecureTaskAPI.Interfaces.IServices;
 using SecureTaskAPI.Models.Constants;
 using SecureTaskAPI.Models.DTOs;
-using SecureTaskAPI.Models.DTOs.SecureTaskAPI.Models.DTOs;
 
 namespace SecureTaskAPI.Managers
 {
@@ -36,7 +35,7 @@ namespace SecureTaskAPI.Managers
                 var result = await _userManager.AddToRoleAsync(user, role);
                 return new Result { Success = true, Message = "Role assigned to user successfully" };
             }
-            catch (Exception ex)
+            catch (Exception)
             {
                 return new Result { Success = false,Message= "Failed to Assign Role"};
             }
@@ -51,7 +50,7 @@ namespace SecureTaskAPI.Managers
                 var result = await _userManager.DeleteAsync(user);
                 return new Result { Success = true, Message = "User Deleted" };
             }
-            catch (Exception ex)
+            catch (Exception)
             {
                 return new Result { Success = false, Message = "Failed to deleted user" };
             }
@@ -65,7 +64,7 @@ namespace SecureTaskAPI.Managers
                 if (user == null) return new Result<UserResponse> { Success = false, Message = ErrorConstants.UserNotFound };
                 var result = _mapper.Map<UserResponse>(user);
                 return new Result<UserResponse> { Success = true, Message = "User found", Data = result };
-            }catch (Exception ex)
+            }catch (Exception)
             {
                 return new Result<UserResponse> { Success = false, Message = "Failed to get user" };
             }
@@ -81,7 +80,7 @@ namespace SecureTaskAPI.Managers
                 return new Result<List<string>> { Success = true, Message = "User Roles Found", Data = result.ToList() };
 
             }
-            catch (Exception ex)
+            catch (Exception )
             {
                 return new Result<List<string>> { Success = false, Message = "failed to find user roles" };
             }
@@ -95,11 +94,11 @@ namespace SecureTaskAPI.Managers
                 if (roleExist == false) return new Result<List<UserResponse>> { Success = false, Message = "No role found with this name" };
                 var users = await _userManager.GetUsersInRoleAsync(role);
                 var response = users.Select(u => _mapper.Map<UserResponse>(u)).ToList();
-                return new Result<List<UserResponse>> { Message = $"Users in role - {role} ", Success = false, Data = response };
+                return new Result<List<UserResponse>> { Message = $"Users in role - {role} ", Success = true, Data = response };
             }
-            catch (Exception ex)
+            catch (Exception)
             {
-                return new Result<List<UserResponse>> { Success=false,Message="Failed to get users in role"};
+                return new Result<List<UserResponse>> { Success=false,Message=ErrorConstants.InternalServerError};
             }
             }
 
@@ -124,7 +123,7 @@ namespace SecureTaskAPI.Managers
                 };
                 return new Result<AuthResponse> { Success = true, Message = "Login Successfull", Data = response };
             }
-            catch (Exception ex)
+            catch (Exception)
             {
                 return new Result<AuthResponse>
                 {
@@ -165,19 +164,43 @@ namespace SecureTaskAPI.Managers
 
                 return new Result<UserResponse> { Success = true, Message = "User registered successfully", Data = response };
             }
-            catch (Exception ex)
+            catch (Exception)
             {
                 return new Result<UserResponse> { Success = false, Message = ErrorConstants.InternalServerError };
             }
         }
+
+        public async Task<Result> SignOut(string userId)
+        {
+            try
+            {
+                var user = await _userManager.FindByIdAsync(userId);
+                if (user == null) return new Result { Success = false, Message = ErrorConstants.UserNotFound };
+                await _signInManager.SignOutAsync();
+                return new Result { Success = true, Message = "Signed out successfully" };
+            }
+            catch (Exception)
+            {
+                return new Result { Success = false, Message = ErrorConstants.InternalServerError };
+            }
+        }
+
         public async Task<Result<UserResponse>> UpdateUserAsync(string userId, UpdateUser dto)
         {
-            var user = await _userManager.FindByIdAsync(userId);
-            if (user == null) return new Result<UserResponse> { Success = false, Message = ErrorConstants.UserNotFound };
-            user.Email = dto.Email:;
-            user.FirstName = dto.FirstName;
-            user.LastName = dto.LastName;
-            user.
+            try
+            {
+                var user = await _userManager.FindByIdAsync(userId);
+                if (user == null) return new Result<UserResponse> { Success = false, Message = ErrorConstants.UserNotFound };
+                user.Email = !string.IsNullOrEmpty(dto.Email) ? dto.Email : user.Email;
+                user.FirstName = !string.IsNullOrEmpty(dto.FirstName) ? dto.FirstName : user.FirstName;
+                user.LastName = !string.IsNullOrEmpty(dto.LastName) ? dto.LastName : user.LastName;
+                var result = await _userManager.UpdateAsync(user);
+                return new Result<UserResponse> { Success = true, Message = "user updated successfully",Data=_mapper.Map<UserResponse>(user) };
+            }
+            catch (Exception)9999
+            {
+                return new Result<UserResponse> { Success = false, Message = ErrorConstants.InternalServerError };
+            }
         }
     }
 }
