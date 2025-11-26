@@ -1,0 +1,14 @@
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Services\bin\Debug\net8.0\SecureTaskAPI.Services.deps.json
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Services\bin\Debug\net8.0\SecureTaskAPI.Services.runtimeconfig.json
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Services\bin\Debug\net8.0\SecureTaskAPI.Services.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Services\bin\Debug\net8.0\SecureTaskAPI.Services.pdb
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Services\obj\Debug\net8.0\SecureTaskAPI.Services.csproj.AssemblyReference.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Services\obj\Debug\net8.0\SecureTaskAPI.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Services\obj\Debug\net8.0\SecureTaskAPI.Services.AssemblyInfoInputs.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Services\obj\Debug\net8.0\SecureTaskAPI.Services.AssemblyInfo.cs
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Services\obj\Debug\net8.0\SecureTaskAPI.Services.csproj.CoreCompileInputs.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Services\obj\Debug\net8.0\SecureTaskAPI.Services.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Services\obj\Debug\net8.0\refint\SecureTaskAPI.Services.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Services\obj\Debug\net8.0\SecureTaskAPI.Services.pdb
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Services\obj\Debug\net8.0\SecureTaskAPI.Services.genruntimeconfig.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Services\obj\Debug\net8.0\ref\SecureTaskAPI.Services.dll

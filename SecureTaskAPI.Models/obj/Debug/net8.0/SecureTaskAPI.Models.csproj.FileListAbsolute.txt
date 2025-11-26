@@ -1,0 +1,14 @@
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Models\bin\Debug\net8.0\SecureTaskAPI.Models.deps.json
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Models\bin\Debug\net8.0\SecureTaskAPI.Models.runtimeconfig.json
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Models\bin\Debug\net8.0\SecureTaskAPI.Models.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Models\bin\Debug\net8.0\SecureTaskAPI.Models.pdb
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Models\obj\Debug\net8.0\SecureTaskAPI.Models.csproj.AssemblyReference.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Models\obj\Debug\net8.0\SecureTaskAPI.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Models\obj\Debug\net8.0\SecureTaskAPI.Models.AssemblyInfoInputs.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Models\obj\Debug\net8.0\SecureTaskAPI.Models.AssemblyInfo.cs
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Models\obj\Debug\net8.0\SecureTaskAPI.Models.csproj.CoreCompileInputs.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Models\obj\Debug\net8.0\SecureTaskAPI.Models.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Models\obj\Debug\net8.0\refint\SecureTaskAPI.Models.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Models\obj\Debug\net8.0\SecureTaskAPI.Models.pdb
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Models\obj\Debug\net8.0\SecureTaskAPI.Models.genruntimeconfig.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Models\obj\Debug\net8.0\ref\SecureTaskAPI.Models.dll

@@ -1,0 +1,17 @@
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.DataAccess\bin\Debug\net8.0\SecureTaskAPI.DataAccess.deps.json
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.DataAccess\bin\Debug\net8.0\SecureTaskAPI.DataAccess.runtimeconfig.json
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.DataAccess\bin\Debug\net8.0\SecureTaskAPI.DataAccess.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.DataAccess\bin\Debug\net8.0\SecureTaskAPI.DataAccess.pdb
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.DataAccess\bin\Debug\net8.0\SecureTaskAPI.Interfaces.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.DataAccess\bin\Debug\net8.0\SecureTaskAPI.Interfaces.pdb
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.DataAccess\obj\Debug\net8.0\SecureTaskAPI.DataAccess.csproj.AssemblyReference.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.DataAccess\obj\Debug\net8.0\SecureTaskAPI.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.DataAccess\obj\Debug\net8.0\SecureTaskAPI.DataAccess.AssemblyInfoInputs.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.DataAccess\obj\Debug\net8.0\SecureTaskAPI.DataAccess.AssemblyInfo.cs
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.DataAccess\obj\Debug\net8.0\SecureTaskAPI.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.DataAccess\obj\Debug\net8.0\SecureTa.11AB1246.Up2Date
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.DataAccess\obj\Debug\net8.0\SecureTaskAPI.DataAccess.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.DataAccess\obj\Debug\net8.0\refint\SecureTaskAPI.DataAccess.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.DataAccess\obj\Debug\net8.0\SecureTaskAPI.DataAccess.pdb
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.DataAccess\obj\Debug\net8.0\SecureTaskAPI.DataAccess.genruntimeconfig.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.DataAccess\obj\Debug\net8.0\ref\SecureTaskAPI.DataAccess.dll

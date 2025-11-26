@@ -1,0 +1,14 @@
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Interfaces\bin\Debug\net8.0\SecureTaskAPI.Interfaces.deps.json
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Interfaces\bin\Debug\net8.0\SecureTaskAPI.Interfaces.runtimeconfig.json
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Interfaces\bin\Debug\net8.0\SecureTaskAPI.Interfaces.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Interfaces\bin\Debug\net8.0\SecureTaskAPI.Interfaces.pdb
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Interfaces\obj\Debug\net8.0\SecureTaskAPI.Interfaces.csproj.AssemblyReference.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Interfaces\obj\Debug\net8.0\SecureTaskAPI.Interfaces.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Interfaces\obj\Debug\net8.0\SecureTaskAPI.Interfaces.AssemblyInfoInputs.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Interfaces\obj\Debug\net8.0\SecureTaskAPI.Interfaces.AssemblyInfo.cs
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Interfaces\obj\Debug\net8.0\SecureTaskAPI.Interfaces.csproj.CoreCompileInputs.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Interfaces\obj\Debug\net8.0\SecureTaskAPI.Interfaces.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Interfaces\obj\Debug\net8.0\refint\SecureTaskAPI.Interfaces.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Interfaces\obj\Debug\net8.0\SecureTaskAPI.Interfaces.pdb
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Interfaces\obj\Debug\net8.0\SecureTaskAPI.Interfaces.genruntimeconfig.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\Authentication\SecureTaskAPI\SecureTaskAPI.Interfaces\obj\Debug\net8.0\ref\SecureTaskAPI.Interfaces.dll

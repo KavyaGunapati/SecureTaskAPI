@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecureTaskAPI", "SecureTaskAPI.csproj", "{F9223167-BDD0-4912-A49E-B4B886F72A22}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecureTaskAPI.DataAccess", "..\SecureTaskAPI.DataAccess\SecureTaskAPI.DataAccess.csproj", "{B2778DE5-427E-4714-9C16-629AA70EB551}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecureTaskAPI.Models", "..\SecureTaskAPI.Models\SecureTaskAPI.Models.csproj", "{4D79CA4A-8F96-4D8A-90A8-86FD478274B8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecureTaskAPI.Interfaces", "..\SecureTaskAPI.Interfaces\SecureTaskAPI.Interfaces.csproj", "{CDCB092A-50CA-4DB5-B05A-FE3AE4F23AC3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecureTaskAPI.Services", "..\SecureTaskAPI.Services\SecureTaskAPI.Services.csproj", "{6AF90A02-DB64-43D0-BDF1-A018774322D8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecureTaskAPI.Managers", "..\SecureTaskAPI.Managers\SecureTaskAPI.Managers.csproj", "{9A6EC082-C1BD-47AF-B49E-815B992901E8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F9223167-BDD0-4912-A49E-B4B886F72A22}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F9223167-BDD0-4912-A49E-B4B886F72A22}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F9223167-BDD0-4912-A49E-B4B886F72A22}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F9223167-BDD0-4912-A49E-B4B886F72A22}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2778DE5-427E-4714-9C16-629AA70EB551}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2778DE5-427E-4714-9C16-629AA70EB551}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2778DE5-427E-4714-9C16-629AA70EB551}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2778DE5-427E-4714-9C16-629AA70EB551}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4D79CA4A-8F96-4D8A-90A8-86FD478274B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4D79CA4A-8F96-4D8A-90A8-86FD478274B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4D79CA4A-8F96-4D8A-90A8-86FD478274B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4D79CA4A-8F96-4D8A-90A8-86FD478274B8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CDCB092A-50CA-4DB5-B05A-FE3AE4F23AC3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CDCB092A-50CA-4DB5-B05A-FE3AE4F23AC3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CDCB092A-50CA-4DB5-B05A-FE3AE4F23AC3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CDCB092A-50CA-4DB5-B05A-FE3AE4F23AC3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6AF90A02-DB64-43D0-BDF1-A018774322D8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6AF90A02-DB64-43D0-BDF1-A018774322D8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6AF90A02-DB64-43D0-BDF1-A018774322D8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6AF90A02-DB64-43D0-BDF1-A018774322D8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9A6EC082-C1BD-47AF-B49E-815B992901E8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A6EC082-C1BD-47AF-B49E-815B992901E8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A6EC082-C1BD-47AF-B49E-815B992901E8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A6EC082-C1BD-47AF-B49E-815B992901E8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5323A747-CAED-434A-BD59-842F6B40631A}
+	EndGlobalSection
+EndGlobal
